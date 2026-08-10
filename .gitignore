@@ -1,47 +1,25 @@
 # Python
+venv/
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
+*.pyc
+*.pyo
+*.pyd
 .Python
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-.venv/
+.env
+*.log
 
-# Virtual Environment
-.venv/
-venv/
-ENV/
+# API keys & secrets
+set.json
+.env.local
 
 # IDE
 .vscode/
 .idea/
 *.swp
-*.swo
-*~
 
-# Environment variables
-.env
-.set.env
-
-# Logs
-*.log
-*.pid
-*.seed
-*.pid.lock
-
-# OS files
+# OS junk
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Desktop.ini
 
-# Project specific
-set.json
-*.pyc
-.DS_Store
-*.db
-*.sqlite3
+# Flask session files (if any)
+flask_session/
