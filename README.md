@@ -24,5 +24,5 @@ A beautiful, responsive chat interface powered by Groq AI with real-time typing 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/PanosGPT.git
+   git clone https://github.com/koutroufinis/PanosGPT.git
    cd PanosGPT
