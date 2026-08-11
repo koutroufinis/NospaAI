@@ -11,7 +11,7 @@ app.secret_key = os.urandom(24)
 CORS(app)
 
 # ---- API Key ----
-GROQ_API_KEY = os.environ.get('GROQ_API_KEY')
+GROQ_API_KEY = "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"
 if not GROQ_API_KEY:
     try:
         with open("set.json", "r") as f:
